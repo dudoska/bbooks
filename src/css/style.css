@@ -78,10 +78,6 @@ header {
     top: 0;
     bottom: 0;
     margin: auto 0;
-}
-
-.slide-button:hover {
-    background-color: var(--vibrant-colar);
     cursor: pointer;
 }
 
@@ -107,9 +103,10 @@ header {
     width: 20px;
     background-color: #fff;
     border-radius: 50%;
+    cursor: pointer;
 }
 
-.active {
+.active, .slide-button:hover{
     background-color: var(--vibrant-colar);
 }
 
