@@ -1,0 +1,253 @@
+/* Цвета темной темы */
+:root {
+    --jet-black: #00272B;
+    --lime-yellow: #e0ff4f;
+    --vibrant-colar: #ff6663;
+    --fuchsia-pop: #ff2ecc;
+    --raspberry-plum: #a51080;
+}
+
+/* Подключение двух шрифтов */
+@font-face {
+    font-family: ElMessiry;
+    src: url("../fonts/ElMessiri-VariableFont_wght.ttf");
+}
+
+@font-face {
+    font-family: Overpass;
+    src: url("../fonts/Overpass-VariableFont_wght.ttf");
+}
+
+body {
+    margin: auto 0;
+    font-family: "Overpass";
+    background-color: var(--jet-black);
+}
+
+/* Стиль меню навигации */
+header {
+    height: 70px;
+    border-radius: 3px;
+    align-items: center;
+    background-color: #00606b;
+}
+
+.header-name {
+    color: #fff;
+    font-size: 25px;
+    margin-left: 10px;
+}
+
+/* Доп. стиль для меню навигации */
+.navig {
+    border-top: white solid 1px;
+    border-bottom: white solid 1px;
+    background-color: #00606b;
+    justify-content: space-around;
+    color: white;
+    display: flex;
+}
+
+.navig div {
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.navig a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Стиль для слайдера со всеми элементами */
+.slider {
+    /* margin: 0 auto; */
+    width: 100%;
+    height: 500px;
+    background-color: #00515a;
+    position: relative;
+    
+    display: flex;
+    justify-self: center;
+    align-items: center;
+}
+
+.slider-button {
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    line-height: 38px;
+    font-size: 20px;
+    background-color: #dbdbdb;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.right-button {
+    top: 50%;
+    right: 10px;
+}
+
+.left-button {
+    top: 50%;
+    left: 10px;
+}
+
+.slider-arounds {
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    bottom: 20px;
+    left: 47.5%;
+}
+
+.slider-around {
+    width: 20px;
+    height: 20px;
+    background-color: #dbdbdb;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.active, .slider-button:hover {
+    background-color: var(--vibrant-colar);
+}
+
+/* Стиль для слайда */
+.slide {
+    background-color: white;
+    height: 300px;
+    max-width: 300px;
+    width: 80%;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    margin: 0 auto;
+}
+
+.slide-name, .slide-price {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.slide-name {
+    font-size: 15px;
+}
+
+.slide-image {
+    width: 100%;
+    height: 200px;
+    background-image: url("../img/slides/slide_1.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    border-radius: 15px 15px 0px 0px;
+}
+
+/* Стиль для элементов поиска */
+.search {
+    width: 100%;
+    height: 150px;
+    background-color: #006772;
+    align-content: center;
+}
+
+.search-items {
+    display: flex;
+    justify-content: center;
+}
+
+.search-button {
+    background-color: white;
+    width: 80px;
+    text-align: center;
+    align-content: center;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.search-text {
+    color: white;
+    font-size: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.search-input {
+    border: none;
+    border-radius: 3px;
+}
+
+.advantages {
+    width: 100%;
+    height: 500px;
+    background-color: red;
+}
+
+/* ##### Страница регистрация / авторизация ##### */
+
+.form {
+    width: 400px;
+    padding: 20px;
+    margin: 0 auto;
+    border: 1px solid #ff6663;
+    border-radius: 10px;
+    margin-top: 50px;
+    box-shadow: 0px 0px 5px #000;
+}
+
+.form h2 {
+    text-align: center;
+}
+
+.form input {
+    display: block;
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.form input[type="text"], 
+.form input[type="email"], 
+.form input[type="date"], 
+.form input[type="password"] {
+    height: 30px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-size: 17px;
+    box-sizing: border-box;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+
+/* .form input::placeholder {
+    color:#00e5ff;
+} */
+
+.form input[type="submit"] {
+    border-radius: 5px;
+    border: 1px solid black;
+    height: 30px;
+    width: 250px;
+    font-size: 16px;
+    margin: 0 auto;
+    margin-top: 15px;
+}
+
+.form input[type="submit"]:hover {
+    background-color: #dbdbdb;
+}
+
+.form input[type="submit"]:active {
+    background-color: black;
+}
+
+.accept input {
+    display: inline;
+    width: 25px;
+}
+
+.form hr {
+    background-color: #a51080;
+    height: 2px;
+}
